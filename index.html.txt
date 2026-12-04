@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My AI Projects</title>
+</head>
+<body>
+
+    <h1>My AI Projects</h1>
+
+    <h2>Website</h2>
+    <a href="https://aistudio.google.com/apps/b2721a79-128c-4724-b774-fc2ee2d22dac?showAssistant=true&showPreview=true&fullscreenApplet=true">
+        Open Website
+    </a>
+
+    <h2>Dashboard</h2>
+    <a href="https://share.gemini.google/jtZ6sfKJLNaD dashboard">
+        Open Dashboard
+    </a>
+
+    <h2>Game</h2>
+    <a href="https://ai.studio/apps/234d98cf-16c9-4f78-9afc-707b9354f045 ludo">
+        Play Game
+    </a>
+
+</body>
+</html>
